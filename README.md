@@ -8,7 +8,7 @@ Stridenote ([stridenote.net](https://stridenote.net)) is my research-based techn
 
 - **Local-first AI** - running open models on my own hardware, evaluating coding agents, runtimes, and inference platforms hands-on.
 - **Web and product** - directing the build of WordPress full-site-editing themes and plugins, design systems, and static sites, guiding AI tools rather than hand-writing code.
-- **Immersive tech** - real-time 3D and digital humans (MA Applied Immersive Technology, Teesside).
+- **Immersive tech** - real-time 3D and digital humans
 - **Media** - video and audio production, photography, and interviews.
 - **Technical writing** - article writing, news writing, and explainers on technology, fintech, web3, and AI.
 
